@@ -1,0 +1,52 @@
+date,category,amount,note
+2026-09-01,Rent,6500.0,room rent
+2026-09-06,Entertainment,875.99,cricket match ticket
+2026-09-06,Health,599.69,doctor visit
+2026-09-06,Food,396.29,canteen lunch
+2026-09-10,Education,,printouts
+2026-09-13,Education,1036.2,online course
+2026-09-14,Shopping,2328.02,clothes
+2026-09-14,Education,971.48,printouts
+2026-09-16,Education,1593.99,online course
+2026-09-16,Food,438.22,groceries
+2026-09-17,Shopping,2188.95,headphones
+2026-09-18,Entertainment,840.16,streaming plan
+2026-09-22,Health,1251.82,doctor visit
+2026-09-23,Shopping,-250.0,clothes
+2026-09-24,Utilities,828.97,electricity
+2026-09-24,Health,842.35,gym fee
+2026-09-28,Health,184.03,pharmacy
+2026-10-01,Rent,6500.0,room rent
+2026-10-02,Entertainment,592.38,cricket match ticket
+2026-10-02,Transport,168.29,auto to station
+2026-10-02,Food,333.63,groceries
+2026-10-04,Transport,123.37,auto to station
+2026-10-06,Entertainment,abc,cricket match ticket
+2026-10-07,Transport,80.58,bus pass top-up
+2026-10-08,Health,991.06,gym fee
+2026-10-12,Transport,101.92,bus pass top-up
+2026-10-13,Health,439.1,gym fee
+2026-10-15,Entertainment,820.82,cricket match ticket
+2026-10-18,Entertainment,371.42,cricket match ticket
+2026-10-19,Education,624.69,online course
+2026-10-20,Entertainment,,movie
+2026-10-21,Entertainment,393.89,streaming plan
+2026-10-23,Transport,263.09,bus pass top-up
+2026-10-26,Utilities,1011.46,mobile recharge
+2026-11-01,Rent,6500.0,room rent
+2026-11-02,Food,404.04,canteen lunch
+2026-11-02,Food,296.11,groceries
+2026-11-03,Transport,-80.5,auto to station
+2026-11-05,Education,632.63,online course
+2026-11-12,Education,1607.37,printouts
+2026-11-12,Food,95.49,canteen lunch
+2026-11-14,Education,349.24,printouts
+2026-11-17,Entertainment,682.56,movie
+2026-11-18,Food,270.43,canteen lunch
+2026-11-18,Health,,pharmacy
+2026-11-19,Transport,129.07,metro card
+2026-11-19,Entertainment,237.67,cricket match ticket
+2026-11-20,Health,1422.88,gym fee
+2026-11-21,Transport,233.91,metro card
+2026-11-26,Transport,174.18,bus pass top-up
+2026-11-26,Transport,211.5,metro card

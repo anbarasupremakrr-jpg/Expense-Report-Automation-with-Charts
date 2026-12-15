@@ -1,0 +1,19 @@
+date,category,amount,note
+2026-09-02,Food,180.50,canteen lunch
+2026-09-05,Transport,60.00,bus pass top-up
+2026-09-09,Education,450.00,lab record books
+2026-09-15,Entertainment,300.00,movie
+2026-09-21,Utilities,399.00,mobile recharge
+2026-09-28,Shopping,1250.75,shoes
+2026-10-03,Food,220.00,groceries
+2026-10-07,Transport,90.00,metro card
+2026-10-12,Education,799.00,online course
+2026-10-18,Health,350.00,pharmacy
+2026-10-25,Entertainment,150.00,streaming plan
+2026-10-27,Food,abc,bad row
+2026-11-01,Food,260.40,canteen lunch
+2026-11-06,Utilities,399.00,mobile recharge
+2026-11-10,Shopping,899.99,backpack
+2026-11-14,Transport,120.00,auto to station
+2026-11-20,Education,,missing amount
+2026-11-22,Health,-100.00,negative row
